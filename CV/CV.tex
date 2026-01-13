@@ -1,0 +1,258 @@
+\documentclass[11pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.75in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+
+% Color definitions
+\definecolor{darkblue}{RGB}{25, 25, 112}
+\definecolor{darkgray}{RGB}{80, 80, 80}
+
+% Hyperref setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=darkblue,
+    filecolor=darkblue,
+    urlcolor=darkblue,
+    pdfpagemode=FullScreen,
+    pdfauthor={Alok Mishra},
+    pdftitle={Alok Mishra - AI/ML Developer CV}
+}
+
+% Remove page numbering
+\pagestyle{empty}
+
+% Section formatting
+\titleformat{\section}
+  {\color{darkblue}\Large\bfseries\uppercase}
+  {}{0em}
+  {}[\titlerule]
+
+\titleformat{\subsection}
+  {\color{darkgray}\large\bfseries}
+  {}{0em}
+  {}
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+% Reduce spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\itemsep}{0pt}
+\setlength{\parsep}{0pt}
+\setlength{\topsep}{0pt}
+\setlength{\partopsep}{0pt}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \color{darkblue} Alok Mishra} \\
+    \vspace{5pt}
+    \large{\color{darkgray} AI/ML Developer \& Startup Co-Founder} \\
+    \vspace{10pt}
+    \small 
+    \faIcon{phone} \href{tel:+919325158188}{+91 9325158188} $|$ 
+    \faIcon{envelope} \href{mailto:alokajaymishra@gmail.com}{alokajaymishra@gmail.com} $|$ 
+    \faIcon{map-marker-alt} Mumbai, Maharashtra \\
+    \vspace{2pt}
+    \faIcon{github} \href{https://github.com/Alok-Mishra6}{github.com/Alok-Mishra6} $|$ 
+    \faIcon{linkedin} \href{https://www.linkedin.com/in/alok-mishra-65a3a9319/}{linkedin.com/in/alok-mishra-65a3a9319}
+\end{center}
+
+%----------SUMMARY----------
+\section{Professional Summary}
+\vspace{3pt}
+\small{AI/ML Developer and Startup Co-Founder with proven track record in building funded deeptech ventures and publishing at premier international conferences. Currently co-founding government-backed underwater AI startup (MeitY Startup Hub funded) developing computer vision solutions for marine applications. Published researcher at ECIR 2026 with expertise in large language models, information retrieval systems, and deep learning. National hackathon finalist with demonstrated ability to deliver production-ready AI solutions. Specializes in computer vision, natural language processing, parameter-efficient fine-tuning, and scalable AI system architecture. Pursuing integrated BS-MS at IISER Kolkata while building entrepreneurial ventures and conducting independent AI research.}
+
+%----------EDUCATION----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Integrated BS–MS in Science (Major: Physics/Chemistry)}{Aug 2024 -- Jul 2029}
+      {Indian Institute of Science Education and Research (IISER), Kolkata}{}
+      \vspace{6pt}
+      \resumeItemListStart
+        \resumeItem{Pursuing integrated Bachelor's and Master's degree in science with expected major in Physics or Chemistry}
+        \resumeItem{Conducting independent AI/ML research projects alongside core science curriculum}
+        \resumeItem{Active participant in hackathons, research initiatives, and entrepreneurial ventures}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%----------ENTREPRENEURIAL VENTURES----------
+\section{Entrepreneurial Ventures}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Co-Founder}{Jan 2025 -- Present}
+      {UnderWater AI -- Deeptech Startup}{Incubated at RISE Foundation, IISER Kolkata}
+      \resumeItemListStart
+        \resumeItem{Co-founded deeptech startup funded by \textbf{MeitY Startup Hub (MSH)} through the \textbf{GENESIS} program}
+        \resumeItem{Developing software solutions to enhance underwater image quality using deep neural networks and early fusion learning for marine species identification, serving researchers and industrial marine applications}
+        \resumeItem{\textbf{Status:} Funded | DPIIT registration in progress (Q1 2026) | Product shipping by 2027}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%----------PUBLICATIONS----------
+\section{Publications}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{AgriIR: A Scalable Framework for Domain-Specific Knowledge Retrieval}}{Jan 2026}
+      \resumeItemListStart
+        \resumeItem{\textbf{Accepted at ECIR 2026 IR-for-Good Track} — 48th European Conference on Information Retrieval (34.5\% acceptance rate: 19 of 55 submissions)}
+        \resumeItem{Developed a scalable information retrieval framework specifically designed for agricultural domain knowledge accessibility in developing regions}
+        \resumeItem{Implemented advanced retrieval algorithms optimized for domain-specific terminology and contextual understanding}
+        \resumeItem{To be published in Springer's Lecture Notes in Computer Science (LNCS) series}
+        \resumeItem{Contributed to advancing domain-specific retrieval systems for social good applications}
+      \resumeItemListEnd
+      
+    \resumeProjectHeading
+      {\textbf{Hierarchical Opinion Classification using Large Language Models}}{Dec 2024}
+      \resumeItemListStart
+        \resumeItem{\textit{Co-author}: Shuvam Banerji Seal, Alok Mishra, and Utkarsha Ghosh}
+        \resumeItem{Developed novel parameter-efficient fine-tuning approach for Gemma LLM with custom two-layer classification head}
+        \resumeItem{Reformulated three-level hierarchical opinion labels into an 8-class flat scheme for direct optimization}
+        \resumeItem{Implemented class-weighted cross-entropy loss to address data imbalance in minority categories}
+        \resumeItem{Explored dual methodologies: selective fine-tuning with custom heads and instruction-tuning with masked loss functions}
+        \resumeItem{Contributed to advancing LLM adaptation techniques for hierarchical classification under computational constraints}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%----------HACKATHON ACHIEVEMENTS----------
+\section{Hackathon Achievements \& Competitive Projects}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Capital India Hackathon — National Finalist}{2024--2025}
+      {National Level Competition}{India}
+      \resumeItemListStart
+        \resumeItem{Selected as one of the national finalists among hundreds of teams across India, competing in a highly competitive environment}
+        \resumeItem{Developed a comprehensive AI-based solution addressing real-world challenges with focus on scalability and practical implementation}
+        \resumeItem{Designed end-to-end system architecture including data pipeline, ML model deployment, and user interface}
+        \resumeItem{Presented solution to panel of industry experts and investors, receiving recognition for innovation and technical execution}
+        \resumeItem{Demonstrated ability to work under tight deadlines while maintaining high code quality and system performance}
+        \resumeItem{Collaborated effectively with cross-functional team members to deliver production-ready prototype}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Inter-IISER Hackathon — Finalist}{2024--2025}
+      {Inter-Institute Competition}{IISER Network}
+      \resumeItemListStart
+        \resumeItem{Selected as finalist in prestigious inter-IISER competition, competing against top talent from premier research institutes}
+        \resumeItem{Led multidisciplinary team in designing innovative ML-driven solution for complex problem statement}
+        \resumeItem{Implemented machine learning algorithms and developed intelligent system within 24-hour time constraint}
+        \resumeItem{Showcased rapid prototyping skills, technical creativity, and ability to deliver functional solutions under pressure}
+        \resumeItem{Received appreciation for technical innovation, clean code architecture, and presentation quality}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%----------RESEARCH EXPERIENCE----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Independent AI/ML Researcher}{Aug 2024 -- Present}
+      {Self-Directed Research Projects}{Independent Research}
+      \resumeItemListStart
+        \resumeItem{Conducted research on information retrieval systems and hierarchical classification, resulting in publications at international conferences}
+        \resumeItem{Designed and implemented scalable frameworks for domain-specific knowledge retrieval in agricultural contexts}
+        \resumeItem{Developed parameter-efficient fine-tuning strategies for transformer-based models and large language models}
+        \resumeItem{Built custom classification architectures with LayerNorm, Linear, and GELU activation layers}
+        \resumeItem{Created comprehensive training pipelines using PyTorch, including data preprocessing, loss optimization, and evaluation metrics}
+        \resumeItem{Optimized hyperparameters and model architectures to achieve improved performance on imbalanced and domain-specific datasets}
+        \resumeItem{Applied advanced techniques including instruction-tuning, model quantization, and retrieval-augmented generation (RAG)}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%----------CERTIFICATIONS----------
+\section{Certifications \& Professional Development}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Qiskit Fall Fest}}{2024}
+      \resumeItemListStart
+        \resumeItem{Completed IBM Quantum Computing Program focused on quantum algorithms and circuit design}
+        \resumeItem{Gained hands-on experience with Qiskit framework for quantum application development}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%----------TECHNICAL SKILLS----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages:} Python, JavaScript, C++, HTML, CSS, Bash Shell Scripting \\
+     \textbf{Machine Learning \& Deep Learning:} PyTorch, TensorFlow, Keras, Scikit-learn, Neural Networks, CNN, RNN, LSTM, Deep Neural Networks \\
+     \textbf{Python Libraries:} NumPy, Pandas, SciPy, Matplotlib, Seaborn, OpenCV \\
+     \textbf{Computer Vision:} OpenCV, Image Processing, Image Enhancement, Object Detection, Species Identification, Underwater Imaging \\
+     \textbf{Natural Language Processing:} Hugging Face Transformers, Large Language Models, Transformer Models, BERT, GPT, Fine-tuning, Tokenization \\
+     \textbf{Large Language Models:} Qwen2-4B, Qwen3-4B, Gemma (1B, 27B), DeepSeek, LLaMA-3.2:1B, Model Fine-tuning, Embeddings \\
+     \textbf{LLM Technologies:} Parameter-Efficient Fine-Tuning (PEFT), LoRA, QLoRA, Instruction-Tuning, Model Quantization, Prompt Engineering \\
+     \textbf{Retrieval-Augmented Generation:} RAG Systems, Vector Databases, Document Retrieval, Semantic Search, Embeddings \\
+     \textbf{Information Retrieval:} Domain-Specific Retrieval, Search Optimization, Ranking Algorithms, FAISS, Sentence Transformers \\
+     \textbf{AI Frameworks:} Hugging Face Transformers, Langchain, FAISS, Sentence Transformers, Streamlit \\
+     \textbf{Data Science:} Pandas, NumPy, SciPy, Matplotlib, Seaborn, Data Preprocessing, Feature Engineering, Data Visualization \\
+     \textbf{MLOps \& Deployment:} Docker, Git, GitHub, CI/CD, Model Deployment, API Development, Flask, FastAPI, Streamlit \\
+     \textbf{Development Tools:} Jupyter Notebook, Google Colab, VS Code, Version Control, LaTeX \\
+     \textbf{Operating Systems:} Linux (Arch Linux), Unix, Shell Scripting \\
+     \textbf{Quantum Computing:} Qiskit, Quantum Algorithms, Quantum Circuit Design \\
+     \textbf{Visualization \& Animation:} Matplotlib, Seaborn, Manim, OpenCV \\
+     \textbf{Specialized Skills:} Early Fusion Learning, Loss Function Design, Model Optimization, Hyperparameter Tuning, System Architecture
+    }}
+ \end{itemize}
+
+%----------SOFT SKILLS----------
+\section{Core Competencies}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Entrepreneurial Leadership:} Co-founded and secured government funding for deeptech startup while pursuing rigorous science degree \\
+     \textbf{Research \& Publication:} Published researcher at premier international conferences with peer-reviewed contributions in AI/ML \\
+     \textbf{Competitive Excellence:} Proven track record in national and inter-institute hackathons with finalist achievements \\
+     \textbf{Problem-Solving \& Critical Thinking:} Analytical approach to complex AI/ML challenges with focus on scalable, production-ready solutions \\
+     \textbf{Rapid Prototyping:} Ability to design, develop, and deploy functional AI systems under tight time constraints \\
+     \textbf{Domain Expertise:} Specialized knowledge in information retrieval, agricultural technology, underwater imaging, and AI for social good \\
+     \textbf{Adaptability \& Continuous Learning:} Quick adoption of new technologies and methodologies in rapidly evolving AI landscape \\
+     \textbf{Collaboration \& Teamwork:} Effective cross-functional collaboration in research projects and competitive hackathon environments \\
+     \textbf{Technical Communication:} Ability to articulate complex technical concepts clearly in research papers, presentations, and documentation
+    }}
+ \end{itemize}
+
+\end{document}
